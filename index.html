@@ -74,9 +74,10 @@ header{position:relative;min-height:min(100svh,960px);display:flex;flex-directio
 header::after{content:"";position:absolute;inset:auto 0 0;height:min(34%,270px);background:linear-gradient(transparent,#07090ab8 58%,#07090a);pointer-events:none}
 .mond{animation:aufgang 3.4s cubic-bezier(.22,.7,.2,1) .35s both}
 .wartet .mond{animation-play-state:paused}
-@keyframes aufgang{0%{transform:translateY(5%) scale(.28);opacity:0}22%{opacity:1}100%{transform:none;opacity:1}}
+@keyframes aufgang{0%{transform:translateY(5%) scale(.28);opacity:0}22%{opacity:1}100%{transform:scale(1.3);opacity:1}}
 .portrait{position:absolute;right:0;bottom:0;width:100%;height:auto}
-.mond{position:absolute;width:132%;height:auto;left:-10%;top:-11%;border-radius:50%;filter:brightness(1);box-shadow:0 0 110px #c8402b59}
+.mond{position:absolute;width:132%;height:auto;left:-10%;top:-11%;border-radius:50%;transform:scale(1.3);filter:brightness(1);box-shadow:0 0 110px #c8402b59}
+@media(max-width:1500px){.mond{transform-origin:12% 45%}}@media(max-width:1200px){.mond{transform-origin:0 45%}}
 header nav{position:relative;z-index:2}
 header nav a{padding:0 18px;border-radius:var(--rund);background:linear-gradient(var(--glas),var(--glas)),#07090a80;color:#fff;box-shadow:inset 0 0 0 1px #d9634c8c;font-weight:500;line-height:1.1;transition:background .2s}
 header nav a:hover{background:linear-gradient(var(--glas-an),var(--glas-an)),#07090a80;text-decoration:none}
@@ -165,7 +166,7 @@ dialog::backdrop{background:#000}
 @media(max-width:760px){
 #vorwort{padding-block:0 84px}#vorwort div{width:auto}#vorwort>img{width:calc(100% + 2*max(6vw,22px))}
 header{min-height:0}nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;font-size:18px}header nav a{justify-content:center;padding:0 8px;text-align:center}.name{width:auto;margin:0;padding-block:22px 0}.name p{margin-top:12px}.name .intro{margin-top:16px}.go{margin-top:22px}.go a{display:none}
-.ich{position:relative;right:auto;height:auto;width:min(100%,460px);max-width:none;margin:26px auto 0}.mond{left:-9%;width:124%;top:-5%}
+.ich{position:relative;right:auto;height:auto;width:min(100%,460px);max-width:none;margin:26px auto 0}.mond{left:-9%;width:124%;top:-5%;transform-origin:50% 0}
 #band2 img{min-height:0;aspect-ratio:1;object-position:100% 50%}#band2::after{display:none}.teaser{position:static;width:auto;padding:30px 22px 46px}
 .book{display:block;min-height:0;padding-block:0 84px}
 .book>img{position:static;width:calc(100% + 2*max(6vw,22px));margin-inline:calc(-1*max(6vw,22px));height:58svh;-webkit-mask:linear-gradient(transparent,#000 14% 70%,transparent);mask:linear-gradient(transparent,#000 14% 70%,transparent)}
