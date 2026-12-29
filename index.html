@@ -98,15 +98,16 @@ nav a:hover{text-decoration:underline}
 #buecher img{width:58%;object-position:54% 50%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 26%),linear-gradient(transparent,#000 14% 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 26%),linear-gradient(transparent,#000 14% 86%,transparent)}
 #buecher div>p,#autor div>p{margin-top:.75em}#buecher .vol{margin:0 0 14px;color:#f0866f}
 #buecher .big{font-size:clamp(25px,2.6vw,36px);line-height:1.2;margin:24px 0 20px}
-#buecher .open{margin-top:30px}.isbn,.src{color:var(--dim);font-size:17px}
+#buecher .kaufen,#buecher .kauf{display:flex;gap:9px;width:auto;margin:0;max-width:none}#buecher .kaufen{flex-wrap:wrap;margin:30px 0 14px}#buecher .kaufen::before,#buecher .kauf::before{content:none}
+#buecher .kaufen .open{padding:0 20px;min-height:56px}.kauf a{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;padding:0 14px;border-radius:var(--rund);background:var(--glas);box-shadow:inset 0 0 0 1px #d9634c8c;color:#fff;font-weight:500;line-height:1.12;text-decoration:none;white-space:nowrap;transition:background .2s}.kauf a:hover{background:var(--glas-an)}.kauf small{font-size:14px;font-weight:400}.isbn,.src{color:var(--dim);font-size:17px}
 #buecher .ton{position:absolute;z-index:2;right:max(4vw,22px);bottom:64px;width:auto;display:flex;align-items:center;gap:16px;padding:9px 26px 9px 9px;border-radius:60px;background:#07090ae0;box-shadow:0 10px 34px #000a}
 #buecher .ton::before{display:none}
-.ton button{flex:none;width:84px;height:84px;padding:0;border:0;border-radius:50%;background:var(--glas);box-shadow:inset 0 0 0 3px #e0705a,0 0 0 0 #bb3a2680;animation:ruf 2.6s ease-out 4s 3}
-.ton button:hover{background:var(--glas-an)}.ton.an button{animation:none}
-@keyframes ruf{0%{box-shadow:inset 0 0 0 3px #e0705a,0 0 0 0 #bb3a2699}70%,100%{box-shadow:inset 0 0 0 3px #e0705a,0 0 0 26px #bb3a2600}}
-.ton svg{width:48px;height:48px;display:block;margin:auto;fill:#fff}.ton .s,.ton.an .p{display:none}.ton.an .s{display:block}
+.ton button{flex:none;width:84px;height:84px;padding:0;border:0;border-radius:50%;background:#f28a1e;box-shadow:inset 0 0 0 3px #ffb761,0 0 0 0 #f28a1e80;animation:ruf 2.6s ease-out 4s 3}
+.ton button:hover{background:#ff9d38}.ton.an button{animation:none}
+@keyframes ruf{0%{box-shadow:inset 0 0 0 3px #ffb761,0 0 0 0 #f28a1e99}70%,100%{box-shadow:inset 0 0 0 3px #ffb761,0 0 0 26px #f28a1e00}}
+.ton svg{width:48px;height:48px;display:block;margin:auto;fill:#1c0d02}.ton .s,.ton.an .p{display:none}.ton.an .s{display:block}
 .lauf{display:grid;min-width:150px;line-height:1.25}.lauf b{font-weight:500;font-size:24px}.wer{font-size:16px;color:var(--bone)}#zeit{font-size:16px;color:#e6c9a6;font-variant-numeric:lining-nums tabular-nums}
-#stelle{display:none;width:100%;height:26px;margin:2px 0 0;accent-color:#e0705a}.ton.offen #stelle{display:block}
+#stelle{display:none;width:100%;height:26px;margin:2px 0 0;accent-color:#f28a1e}.ton.offen #stelle{display:block}
 #autor h2{margin-bottom:26px}
 /* Band 1 und Vorwort: ein Hintergrund, Petrol geht in Schwarz ueber */
 .fluss{position:relative;isolation:isolate;overflow-x:clip;background:url(geflecht-schwarz.svg)}
@@ -115,7 +116,7 @@ nav a:hover{text-decoration:underline}
 #vorwort{padding-block:clamp(60px,9vh,100px) clamp(84px,13vh,140px)}#vorwort div{width:min(29em,44vw)}#vorwort div p{margin:0 0 .7em}#vorwort h2+p{margin-top:26px}
 @media(min-width:761px){#vorwort div{margin-left:auto}
 #vorwort img{left:0;right:auto;width:62%;object-position:57% 50%!important;-webkit-mask-image:linear-gradient(270deg,transparent,#000 46%),linear-gradient(transparent,#000 14% 86%,transparent);mask-image:linear-gradient(270deg,transparent,#000 46%),linear-gradient(transparent,#000 14% 86%,transparent)}}
-@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){header nav a,.open,.bar button,.ton button{translate:var(--mx,0) var(--my,0);transition:translate .55s cubic-bezier(.2,1.5,.4,1),background .2s}.zieht{transition:translate .16s ease-out,background .2s!important}}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){header nav a,.open,.kauf a,.bar button,.ton button{translate:var(--mx,0) var(--my,0);transition:translate .55s cubic-bezier(.2,1.5,.4,1),background .2s}.zieht{transition:translate .16s ease-out,background .2s!important}}
 #schnee{position:fixed;inset:0;width:100%;height:100%;z-index:4;pointer-events:none}
 blockquote{margin:0;font-size:clamp(26px,2.7vw,38px);line-height:1.28}.book h2+p+.src{margin:-14px 0 0!important}blockquote p+p{margin-top:.7em}.src{margin-top:26px!important}.teaser .src{margin-top:18px!important}
 .name{position:relative;z-index:1;margin-block:auto;padding-block:30px 60px;width:min(30em,48vw)}
@@ -171,6 +172,7 @@ header{min-height:0}nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr
 #autor::before{-webkit-mask:linear-gradient(transparent 10px,#000 var(--ue),#000 calc(100% - 300px),transparent);mask:linear-gradient(transparent 10px,#000 var(--ue),#000 calc(100% - 300px),transparent)}
 #impressum{position:relative;scroll-margin-top:-220px;margin-top:-240px;padding-top:270px!important}
 @media(max-width:1060px){#autor{--ue:150px;padding-block:0 130px}#autor>img{height:min(120vw,82svh);-webkit-mask:linear-gradient(transparent 10px,#000 var(--ue),#000 74%,transparent);mask:linear-gradient(transparent 10px,#000 var(--ue),#000 74%,transparent)}}
+@media(max-width:560px){#buecher .kaufen .open{width:100%}#buecher .kauf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%}.kauf a{padding:0 4px}}
 @media(max-width:760px){#autor{--ue:70px;scroll-margin-top:-50px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}html{scroll-behavior:auto}}
 </style></head><body>
@@ -195,7 +197,9 @@ header{min-height:0}nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr
 <p>Und unter einem alten Kittel hängt eine Scheibe, so rot, als hätte sie jemand aus dem Abendhimmel geschnitten. Wenn man sie berührt, singt sie. Sie weiß, wann der Himmel Hunger bekommt. Männer werden für sie töten. Einer von ihnen sitzt jeden Abend mit am Feuer.</p>
 <p>Zwischen Tamri und dir stehen dreihundert Mütter. Hätte eine von ihnen aufgegeben, gäbe es dich nicht.</p>
 <p>Setz dich. Leg Holz nach. Und zähl mit.</p>
-<button class="open" id="open0">Den Anfang lesen</button><p class="isbn">ISBN 978-3-605-85139-0</p></div></section>
+<div class="kaufen"><button class="open" id="open0">Den Anfang lesen</button>
+<!-- Bestelllinks: vorerst Startseiten, spaeter durch die Buchseiten ersetzen -->
+<div class="kauf"><a href="https://www.amazon.de/" target="_blank" rel="noopener"><small>Bestellen bei</small> Amazon</a><a href="https://www.thalia.de/" target="_blank" rel="noopener"><small>Bestellen bei</small> Thalia</a><a href="https://www.bod.de/" target="_blank" rel="noopener"><small>Bestellen bei</small> BoD</a></div></div><p class="isbn">ISBN 978-3-605-85139-0</p></div></section>
 <section class="book black" id="vorwort"><img src="decke.jpg" alt="Die Hand einer alten Frau auf einer Decke aus vielen Fellstücken" style="object-position:52% 50%">
 <div><h2>Vorwort</h2><p>Mein Name ist Samuel Wolf. Ich möchte mich herzlich bedanken, dass du dich dafür entschieden hast, mein Buch zu lesen.</p><p>Diese Erzählung ist mehr als eine Geschichte. Sie erzählt etwas von dir, etwas, was du über dich vielleicht nur geahnt und doch immer gespürt hast. Jetzt hast du es vor Augen.</p><p>Denk einmal an deine Mutter. Stell hinter sie ihre Mutter und dahinter wieder deren Mutter, immer weiter, eine hinter der anderen. Achttausend Jahre klingen weit weg. Aber in dieser Reihe stehen nur ungefähr dreihundert Frauen, die passen alle auf einen Marktplatz. Keine Einzige von ihnen hat aufgegeben, bevor sie das Leben weitergereicht hatte, sonst würdest du das hier nicht lesen.</p><p>Die Letzte in der Reihe steht nicht. Sie sitzt an einem Feuer, an einem großen Fluss, und hat kalte Füße.</p><p>Ihren Namen kennt niemand mehr. Wovor sie Angst hatte und worüber sie gelacht hat, das steht in keinem Museum. Und trotzdem kennst du sie. Du kennst das Gefühl, wenn im Dunkeln etwas knackt. Du schaust abends nach, ob alle da sind. Du siehst in ein Feuer und kannst nicht wieder wegschauen, und beigebracht hat dir das keiner.</p><p>Das hast du von ihr.</p><p>Ich habe ihr einen Namen gegeben, damit du sie rufen kannst. Eigentlich sind es zwei.</p><p>Also setz dich. Rück ruhig näher, dort hinten zieht es. Gleich fangen zwei alte Frauen an zu erzählen, und die eine von ihnen hört so schnell nicht wieder auf.</p><p>Und wenn das Feuer kleiner wird, leg Holz nach.</p></div></section>
 </div>
@@ -260,7 +264,7 @@ const start=()=>{
 const wahl=()=>ruhe.matches?schnee?.():schnee||start();ruhe.addEventListener?.('change',wahl);wahl();
 
 // Magnetische Buttons: nur mit Maus, der naechste Button folgt dem Zeiger um hoechstens 9 px
-const maus=matchMedia('(hover:hover) and (pointer:fine)'),knoepfe=[...document.querySelectorAll('header nav a,.open,.bar button,.ton button')];let zug=null,plan=0,zeiger;
+const maus=matchMedia('(hover:hover) and (pointer:fine)'),knoepfe=[...document.querySelectorAll('header nav a,.open,.kauf a,.bar button,.ton button')];let zug=null,plan=0,zeiger;
 const loslassen=()=>{if(!zug)return;zug.b.classList.remove('zieht');zug.b.style.removeProperty('--mx');zug.b.style.removeProperty('--my');zug=null};
 const ziehen=()=>{plan=0;if(!zeiger||ruhe.matches||!maus.matches)return loslassen();
  const offen=document.querySelector('dialog[open]');let best=null;
