@@ -89,7 +89,10 @@ nav a:hover{text-decoration:underline}
 .book div{position:relative;z-index:1;width:min(27em,40vw)}
 .vol{color:var(--dim);margin-bottom:14px}
 .book h2+p{margin:26px 0 34px}
-.braid{position:relative;z-index:3;height:96px;margin-block:-48px;background:url(seil.webp) center/auto 96px repeat-x;pointer-events:none}
+.braid{position:relative;z-index:3;isolation:isolate;height:96px;margin-block:-48px;background:url(seil.webp) center/auto 96px repeat-x;pointer-events:none}
+/* Warmes Feuerlicht auf dem Seil, zarter Schein darueber */
+.braid::before{content:"";position:absolute;z-index:-1;inset:-46px 0 40px;background:radial-gradient(60% 100% at 50% 100%,#ff9a4a2e,transparent)}
+.braid::after{content:"";position:absolute;inset:0;background:linear-gradient(#ffb566,#ff8a3c 55%,#c4551f);mix-blend-mode:soft-light;opacity:.85;-webkit-mask:url(seil.webp) center/auto 96px repeat-x;mask:url(seil.webp) center/auto 96px repeat-x}
 .petrol{background:url(geflecht-petrol.svg)}.black{background:url(geflecht-schwarz.svg)}
 .book div::before{content:"";position:absolute;z-index:-1;inset:-60px -70px;background:radial-gradient(closest-side,var(--f) 62%,transparent)}
 .petrol{--f:#0b353b}.black{--f:#07090a}
