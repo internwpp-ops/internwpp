@@ -272,8 +272,8 @@ const start=()=>{
   const sicht=()=>{cancelAnimationFrame(bild);if(!document.hidden){alt=performance.now();bild=requestAnimationFrame(lauf)}};
  addEventListener('resize',mass);document.addEventListener('visibilitychange',sicht);sicht();
  schnee=()=>{cancelAnimationFrame(bild);removeEventListener('resize',mass);document.removeEventListener('visibilitychange',sicht);c.remove();schnee=null}};
-// Der Schnee beginnt erst zwei Minuten nach dem Aufruf und wird innerhalb einer Minute dichter
-let zeit=false;const wahl=()=>ruhe.matches?schnee?.():zeit&&!schnee&&start();setTimeout(()=>{zeit=true;wahl()},120000);ruhe.addEventListener?.('change',wahl);wahl();
+// Der Schnee beginnt erst eine Minute nach dem Aufruf und wird innerhalb einer Minute dichter
+let zeit=false;const wahl=()=>ruhe.matches?schnee?.():zeit&&!schnee&&start();setTimeout(()=>{zeit=true;wahl()},60000);ruhe.addEventListener?.('change',wahl);wahl();
 
 // Magnetische Buttons: nur mit Maus, der naechste Button folgt dem Zeiger um hoechstens 9 px
 const maus=matchMedia('(hover:hover) and (pointer:fine)'),knoepfe=[...document.querySelectorAll('header nav a,.open,.kauf a,.bar button,.ton button')];let zug=null,plan=0,zeiger;
