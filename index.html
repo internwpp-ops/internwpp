@@ -94,7 +94,6 @@ nav a:hover{text-decoration:underline}
 .braid{--v:136px;position:relative;z-index:3;isolation:isolate;height:142px;margin-block:-71px;background:url(seil-knoten.webp) calc(50% + var(--v)) 50%/auto 142px repeat-x;pointer-events:none}main .braid{--v:-789px}
 @media(max-width:1060px){.braid{--v:506px}main .braid{--v:-429px}}
 /* Warmes Feuerlicht auf dem Seil, zarter Schein darueber */
-.braid::before{content:"";position:absolute;z-index:-1;inset:-27px 0 -7px;background:radial-gradient(62% 50% at 50% 50%,#ff9a4a1c,transparent)}
 .braid::after{content:"";position:absolute;inset:0;background:linear-gradient(#ffb566,#ff8a3c 55%,#c4551f);mix-blend-mode:soft-light;opacity:.22;-webkit-mask:url(seil-knoten.webp) calc(50% + var(--v)) 50%/auto 142px repeat-x;mask:url(seil-knoten.webp) calc(50% + var(--v)) 50%/auto 142px repeat-x}
 .petrol{background:url(geflecht-petrol.svg)}.black{background:url(geflecht-schwarz.svg)}
 .book div::before{content:"";position:absolute;z-index:-1;inset:-60px -70px;background:radial-gradient(closest-side,var(--f) 62%,transparent)}
@@ -109,9 +108,8 @@ nav a:hover{text-decoration:underline}
 .isbn,.src{color:var(--dim);font-size:17px}
 #buecher .ton{position:absolute;z-index:2;right:max(4vw,22px);bottom:64px;width:auto;display:flex;align-items:center;gap:16px;padding:9px 26px 9px 9px;border-radius:60px;background:#07090ae0;box-shadow:0 10px 34px #000a}
 #buecher .ton::before{display:none}
-.ton button{flex:none;width:84px;height:84px;padding:0;border:0;border-radius:50%;background:#f28a1e;box-shadow:inset 0 0 0 3px #ffb761,0 0 0 0 #f28a1e80;animation:ruf 2.6s ease-out 4s 3}
-.ton button:hover{background:#ff9d38}.ton.an button{animation:none}
-@keyframes ruf{0%{box-shadow:inset 0 0 0 3px #ffb761,0 0 0 0 #f28a1e99}70%,100%{box-shadow:inset 0 0 0 3px #ffb761,0 0 0 26px #f28a1e00}}
+.ton button{flex:none;width:84px;height:84px;padding:0;border:0;border-radius:50%;background:#f28a1e;box-shadow:inset 0 0 0 3px #ffb761}
+.ton button:hover{background:#ff9d38}
 .ton svg{width:48px;height:48px;display:block;margin:auto;fill:#1c0d02}.ton .s,.ton.an .p{display:none}.ton.an .s{display:block}
 .lauf{display:grid;min-width:150px;line-height:1.25}.lauf b{font-weight:500;font-size:24px}.wer{font-size:16px;color:var(--bone)}#zeit{font-size:16px;color:#e6c9a6;font-variant-numeric:lining-nums tabular-nums}
 #stelle{display:none;width:100%;height:26px;margin:2px 0 0;accent-color:#f28a1e}.ton.offen #stelle{display:block}
