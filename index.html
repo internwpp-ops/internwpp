@@ -85,7 +85,7 @@ nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:non
 nav a:hover{text-decoration:underline}
 
 .book{position:relative;overflow:hidden;min-height:100svh;display:flex;align-items:center;padding-block:80px}
-.book img{position:absolute;right:0;top:0;width:76%;height:100%;-webkit-mask:linear-gradient(90deg,transparent,#000 48%),linear-gradient(transparent,#000 16% 84%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 48%),linear-gradient(transparent,#000 16% 84%,transparent);mask-composite:intersect}
+.book>img{position:absolute;right:0;top:0;width:76%;height:100%;-webkit-mask:linear-gradient(90deg,transparent,#000 48%),linear-gradient(transparent,#000 16% 84%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent,#000 48%),linear-gradient(transparent,#000 16% 84%,transparent);mask-composite:intersect}
 .book div{position:relative;z-index:1;width:min(27em,40vw)}
 .vol{color:var(--dim);margin-bottom:14px}
 .book h2+p{margin:26px 0 34px}
@@ -95,11 +95,12 @@ nav a:hover{text-decoration:underline}
 .petrol{--f:#0b353b}.black{--f:#07090a}
 
 #buecher{padding-block:clamp(80px,12vh,130px)}#buecher div{width:min(31em,42vw)}
-#buecher img{width:58%;object-position:54% 50%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 26%),linear-gradient(transparent,#000 14% 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 26%),linear-gradient(transparent,#000 14% 86%,transparent)}
-#buecher div>p,#autor div>p{margin-top:.75em}#buecher .vol{margin:0 0 14px;color:#f0866f}
+#buecher>img{width:58%;object-position:54% 50%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 26%),linear-gradient(transparent,#000 14% 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 26%),linear-gradient(transparent,#000 14% 86%,transparent)}
+#buecher div>p,#autor div>p{margin-top:.75em}#buecher h2+.vol{margin:14px 0 0;color:#f0866f}
 #buecher .big{font-size:clamp(25px,2.6vw,36px);line-height:1.2;margin:24px 0 20px}
 #buecher .kaufen,#buecher .kauf{display:flex;gap:9px;width:auto;margin:0;max-width:none}#buecher .kaufen{flex-wrap:wrap;margin:30px 0 14px}#buecher .kaufen::before,#buecher .kauf::before{content:none}
-#buecher .kaufen .open{padding:0 20px;min-height:56px}.kauf a{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;padding:0 14px;border-radius:var(--rund);background:var(--glas);box-shadow:inset 0 0 0 1px #d9634c8c;color:#fff;font-weight:500;line-height:1.12;text-decoration:none;white-space:nowrap;transition:background .2s}.kauf a:hover{background:var(--glas-an)}.kauf small{font-size:14px;font-weight:400}.isbn,.src{color:var(--dim);font-size:17px}
+#buecher .kaufen .open{padding:0 20px;min-height:56px}.kauf a{display:flex;flex-direction:column;align-items:center;justify-content:space-between;min-height:56px;padding:6px 11px 7px;border-radius:var(--rund);background:#f3f0e8;color:#1a1d1e;line-height:1.1;text-decoration:none;white-space:nowrap;transition:background .2s}.kauf a:hover{background:#fff}.kauf small{font-size:14px}.kauf img{display:block;flex:none;width:auto;max-width:100%;height:25px;object-fit:contain}.kauf img[alt=Thalia]{height:18px;margin-block:3px 4px}
+.isbn,.src{color:var(--dim);font-size:17px}
 #buecher .ton{position:absolute;z-index:2;right:max(4vw,22px);bottom:64px;width:auto;display:flex;align-items:center;gap:16px;padding:9px 26px 9px 9px;border-radius:60px;background:#07090ae0;box-shadow:0 10px 34px #000a}
 #buecher .ton::before{display:none}
 .ton button{flex:none;width:84px;height:84px;padding:0;border:0;border-radius:50%;background:#f28a1e;box-shadow:inset 0 0 0 3px #ffb761,0 0 0 0 #f28a1e80;animation:ruf 2.6s ease-out 4s 3}
@@ -115,7 +116,7 @@ nav a:hover{text-decoration:underline}
 #buecher::before{content:"";position:absolute;z-index:-1;inset:0 0 -340px;background:url(geflecht-petrol.svg);-webkit-mask:linear-gradient(#000 calc(100% - 860px),transparent);mask:linear-gradient(#000 calc(100% - 860px),transparent)}
 #vorwort{padding-block:clamp(60px,9vh,100px) clamp(84px,13vh,140px)}#vorwort div{width:min(29em,44vw)}#vorwort div p{margin:0 0 .7em}#vorwort h2+p{margin-top:26px}
 @media(min-width:761px){#vorwort div{margin-left:auto}
-#vorwort img{left:0;right:auto;width:62%;object-position:57% 50%!important;-webkit-mask-image:linear-gradient(270deg,transparent,#000 46%),linear-gradient(transparent,#000 14% 86%,transparent);mask-image:linear-gradient(270deg,transparent,#000 46%),linear-gradient(transparent,#000 14% 86%,transparent)}}
+#vorwort>img{left:0;right:auto;width:62%;object-position:57% 50%!important;-webkit-mask-image:linear-gradient(270deg,transparent,#000 46%),linear-gradient(transparent,#000 14% 86%,transparent);mask-image:linear-gradient(270deg,transparent,#000 46%),linear-gradient(transparent,#000 14% 86%,transparent)}}
 @media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){header nav a,.open,.kauf a,.bar button,.ton button{translate:var(--mx,0) var(--my,0);transition:translate .55s cubic-bezier(.2,1.5,.4,1),background .2s}.zieht{transition:translate .16s ease-out,background .2s!important}}
 #schnee{position:fixed;inset:0;width:100%;height:100%;z-index:4;pointer-events:none}
 blockquote{margin:0;font-size:clamp(26px,2.7vw,38px);line-height:1.28}.book h2+p+.src{margin:-14px 0 0!important}blockquote p+p{margin-top:.7em}.src{margin-top:26px!important}.teaser .src{margin-top:18px!important}
@@ -130,7 +131,7 @@ blockquote{margin:0;font-size:clamp(26px,2.7vw,38px);line-height:1.28}.book h2+p
 #band2 img{width:100%;height:auto;min-height:88svh;max-height:120svh;object-position:75% 50%}
 #band2::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#07090acc,#07090a66 32%,transparent 52%);pointer-events:none}
 .teaser{position:absolute;z-index:1;left:max(6vw,22px);top:clamp(76px,12vh,140px);width:min(23em,36vw);text-shadow:0 1px 14px #000c}
-.teaser h2{font-size:clamp(38px,4.6vw,68px)}.teaser .vol{color:#f0866f;margin-bottom:12px}.teaser h2+p{margin:20px 0 10px}
+.teaser h2{font-size:clamp(38px,4.6vw,68px)}.teaser h2+.vol{color:#f0866f;margin:14px 0 0}.teaser .vol+p{margin:18px 0 10px}
 button{font:500 20px/1 "EB Garamond",Garamond,Georgia,serif;cursor:pointer}
 .open{min-height:52px;padding:0 26px;background:var(--glas);color:#fff;box-shadow:inset 0 0 0 1px #d9634c8c;transition:background .2s;border:0;border-radius:var(--rund)}
 .open:hover{background:var(--glas-an)}
@@ -153,27 +154,27 @@ dialog::backdrop{background:#000}
 #autor>img{position:static;width:calc(100% + 2*max(6vw,22px));margin-inline:calc(-1*max(6vw,22px));height:min(100vw,66svh);-webkit-mask:linear-gradient(#000 80%,transparent);mask:linear-gradient(#000 80%,transparent)}
 #autor div{width:auto;max-width:36em;margin-top:10px}
 #buecher{display:block;min-height:0;padding-block:0 84px}
-#buecher img{position:static;width:calc(100% + 2*max(6vw,22px));margin-inline:calc(-1*max(6vw,22px));height:min(105vw,74svh);object-position:59% 50%;-webkit-mask:linear-gradient(transparent,#000 10% 78%,transparent);mask:linear-gradient(transparent,#000 10% 78%,transparent)}
+#buecher>img{position:static;width:calc(100% + 2*max(6vw,22px));margin-inline:calc(-1*max(6vw,22px));height:min(105vw,74svh);object-position:59% 50%;-webkit-mask:linear-gradient(transparent,#000 10% 78%,transparent);mask:linear-gradient(transparent,#000 10% 78%,transparent)}
 #buecher div{width:auto;max-width:36em;margin-top:-20px}
 #buecher .ton{position:relative;right:auto;bottom:auto;width:max-content;max-width:100%;margin:-74px auto 34px}}
 @media(max-width:760px){
-#vorwort{padding-block:0 84px}#vorwort div{width:auto}#vorwort img{width:calc(100% + 2*max(6vw,22px))}
+#vorwort{padding-block:0 84px}#vorwort div{width:auto}#vorwort>img{width:calc(100% + 2*max(6vw,22px))}
 header{min-height:0}nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;font-size:18px}header nav a{justify-content:center;padding:0 8px;text-align:center}.name{width:auto;margin:0;padding-block:22px 0}.name p{margin-top:12px}.name .intro{margin-top:16px}.go{margin-top:22px}.go a{display:none}
 .ich{position:relative;right:auto;height:auto;width:min(100%,460px);max-width:none;margin:26px auto 0}.mond{left:-9%;width:124%;top:-5%}
 #band2 img{min-height:0;aspect-ratio:1;object-position:100% 50%}#band2::after{display:none}.teaser{position:static;width:auto;padding:30px 22px 78px}
 .book{display:block;min-height:0;padding-block:0 84px}
-.book img{position:static;width:calc(100% + 2*max(6vw,22px));margin-inline:calc(-1*max(6vw,22px));height:58svh;-webkit-mask:linear-gradient(transparent,#000 14% 70%,transparent);mask:linear-gradient(transparent,#000 14% 70%,transparent)}
+.book>img{position:static;width:calc(100% + 2*max(6vw,22px));margin-inline:calc(-1*max(6vw,22px));height:58svh;-webkit-mask:linear-gradient(transparent,#000 14% 70%,transparent);mask:linear-gradient(transparent,#000 14% 70%,transparent)}
 .book div{width:auto;margin-top:-34px}
 #impressum{grid-template-columns:minmax(0,1fr)}}
 /* Schriftsteller: blendet ohne Seil aus Band 2 ein und unten ins Impressum aus */
-@media(min-width:761px){#band2{background:#07090a}#band2 img{-webkit-mask:linear-gradient(#000 calc(100% - 330px),transparent calc(100% - 50px));mask:linear-gradient(#000 calc(100% - 330px),transparent calc(100% - 50px))}}
-#autor{scroll-margin-top:-120px;--ue:170px;z-index:1;margin-top:calc(-1*var(--ue));padding-block:calc(var(--ue) + 70px) clamp(120px,20vh,220px);background:linear-gradient(transparent,#07090a var(--ue),#07090a calc(100% - 240px),transparent)}
-#autor>img{-webkit-mask:linear-gradient(transparent 10px,#000 var(--ue),#000 calc(100% - 300px),transparent);mask:linear-gradient(transparent 10px,#000 var(--ue),#000 calc(100% - 300px),transparent)}
-#autor::before{-webkit-mask:linear-gradient(transparent 10px,#000 var(--ue),#000 calc(100% - 300px),transparent);mask:linear-gradient(transparent 10px,#000 var(--ue),#000 calc(100% - 300px),transparent)}
+#band2{background:#07090a}#band2 img{-webkit-mask:linear-gradient(#000 calc(100% - 300px),transparent);mask:linear-gradient(#000 calc(100% - 300px),transparent)}
+#autor{scroll-margin-top:-200px;--ue:130px;--luft:240px;z-index:1;padding-block:440px clamp(120px,20vh,220px);background:linear-gradient(#07090a calc(100% - 240px),transparent)}
+#autor>img{top:var(--luft);height:calc(100% - var(--luft));-webkit-mask:linear-gradient(transparent,#000 var(--ue),#000 calc(100% - 300px),transparent);mask:linear-gradient(transparent,#000 var(--ue),#000 calc(100% - 300px),transparent)}
+#autor::before{top:var(--luft);-webkit-mask:linear-gradient(transparent,#000 var(--ue),#000 calc(100% - 300px),transparent);mask:linear-gradient(transparent,#000 var(--ue),#000 calc(100% - 300px),transparent)}
 #impressum{position:relative;scroll-margin-top:-220px;margin-top:-240px;padding-top:270px!important}
-@media(max-width:1060px){#autor{--ue:150px;padding-block:0 130px}#autor>img{height:min(120vw,82svh);-webkit-mask:linear-gradient(transparent 10px,#000 var(--ue),#000 74%,transparent);mask:linear-gradient(transparent 10px,#000 var(--ue),#000 74%,transparent)}}
-@media(max-width:560px){#buecher .kaufen .open{width:100%}#buecher .kauf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%}.kauf a{padding:0 4px}}
-@media(max-width:760px){#autor{--ue:70px;scroll-margin-top:-50px}}
+@media(max-width:1060px){#autor{--ue:110px;padding-block:130px 130px;scroll-margin-top:-100px}#autor>img{height:min(120vw,82svh);-webkit-mask:linear-gradient(transparent,#000 var(--ue),#000 74%,transparent);mask:linear-gradient(transparent,#000 var(--ue),#000 74%,transparent)}}
+@media(max-width:560px){#buecher .kaufen .open{width:100%}#buecher .kauf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%}.kauf a{padding:6px 4px 7px}}
+@media(max-width:760px){#autor{--ue:60px;padding-top:70px;scroll-margin-top:-50px}#autor>img{-webkit-mask:linear-gradient(transparent,#000 var(--ue),#000 74%,transparent)!important;mask:linear-gradient(transparent,#000 var(--ue),#000 74%,transparent)!important}#band2 img{-webkit-mask:linear-gradient(#000 70%,transparent);mask:linear-gradient(#000 70%,transparent)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}html{scroll-behavior:auto}}
 </style></head><body>
 <header id="start"><script>document.getElementById("start").classList.add("wartet")</script>
@@ -190,7 +191,7 @@ header{min-height:0}nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr
 <section class="book petrol" id="buecher"><img src="buch-auf-tisch.jpg" width="2200" height="1650" alt="Das Buch Der rote Mond liegt im Schein einer Öllampe auf einem alten Holztisch">
 <div class="ton" id="ton" role="group" aria-label="Hörprobe Der rote Mond"><button id="play" aria-label="Hörprobe abspielen"><svg viewBox="0 0 48 48" aria-hidden="true"><path class="p" d="M17 11v26l21-13z"/><path class="s" d="M14 11h7v26h-7zM27 11h7v26h-7z"/></svg></button>
 <span class="lauf"><b>Hörprobe</b><span class="wer">Gelesen von Daniel Volker Fröhlich</span><span id="zeit">11 Minuten</span><input type="range" id="stelle" min="0" max="680" value="0" step="1" aria-label="Stelle in der Hörprobe"></span><audio id="audio" src="hoerprobe.mp3" preload="none"></audio></div>
-<div><p class="vol">Band 1, erscheint am 1. Februar 2027</p><h2>Der rote Mond</h2>
+<div><h2>Der rote Mond</h2><p class="vol">Band 1, erscheint am 1. Februar 2027</p>
 <p class="big">„Heute Nacht frisst der Himmel den Mond.“</p>
 <p>Jeden Abend zählt Tamri die Menschen am Feuer. Siebenundfünfzig müssen es sein. Es gab einen Morgen, da kam sie nur bis zwei.</p>
 <p>6569 vor Christus, an dem Fluss, der viel später Donau heißen wird. Im Süden steht Rauch über den Wäldern, und jeden Tag ist er näher. Im Norden wartet ein Volk, das immer lächelt. Kinder hat es keine. Keine mehr.</p>
@@ -199,13 +200,13 @@ header{min-height:0}nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr
 <p>Setz dich. Leg Holz nach. Und zähl mit.</p>
 <div class="kaufen"><button class="open" id="open0">Den Anfang lesen</button>
 <!-- Bestelllinks: vorerst Startseiten, spaeter durch die Buchseiten ersetzen -->
-<div class="kauf"><a href="https://www.amazon.de/" target="_blank" rel="noopener"><small>Bestellen bei</small> Amazon</a><a href="https://www.thalia.de/" target="_blank" rel="noopener"><small>Bestellen bei</small> Thalia</a><a href="https://www.bod.de/" target="_blank" rel="noopener"><small>Bestellen bei</small> BoD</a></div></div><p class="isbn">ISBN 978-3-605-85139-0</p></div></section>
+<div class="kauf"><a href="https://www.amazon.de/" target="_blank" rel="noopener"><small>Bestellen bei</small><img src="logo-amazon.svg" width="74" height="23" alt="Amazon"></a><a href="https://www.thalia.de/" target="_blank" rel="noopener"><small>Bestellen bei</small><img src="logo-thalia.webp" width="78" height="18" alt="Thalia"></a><a href="https://www.bod.de/" target="_blank" rel="noopener"><small>Bestellen bei</small><img src="logo-bod.svg" width="55" height="26" alt="BoD"></a></div></div><p class="isbn">ISBN 978-3-605-85139-0</p></div></section>
 <section class="book black" id="vorwort"><img src="decke.jpg" alt="Die Hand einer alten Frau auf einer Decke aus vielen Fellstücken" style="object-position:52% 50%">
 <div><h2>Vorwort</h2><p>Mein Name ist Samuel Wolf. Ich möchte mich herzlich bedanken, dass du dich dafür entschieden hast, mein Buch zu lesen.</p><p>Diese Erzählung ist mehr als eine Geschichte. Sie erzählt etwas von dir, etwas, was du über dich vielleicht nur geahnt und doch immer gespürt hast. Jetzt hast du es vor Augen.</p><p>Denk einmal an deine Mutter. Stell hinter sie ihre Mutter und dahinter wieder deren Mutter, immer weiter, eine hinter der anderen. Achttausend Jahre klingen weit weg. Aber in dieser Reihe stehen nur ungefähr dreihundert Frauen, die passen alle auf einen Marktplatz. Keine Einzige von ihnen hat aufgegeben, bevor sie das Leben weitergereicht hatte, sonst würdest du das hier nicht lesen.</p><p>Die Letzte in der Reihe steht nicht. Sie sitzt an einem Feuer, an einem großen Fluss, und hat kalte Füße.</p><p>Ihren Namen kennt niemand mehr. Wovor sie Angst hatte und worüber sie gelacht hat, das steht in keinem Museum. Und trotzdem kennst du sie. Du kennst das Gefühl, wenn im Dunkeln etwas knackt. Du schaust abends nach, ob alle da sind. Du siehst in ein Feuer und kannst nicht wieder wegschauen, und beigebracht hat dir das keiner.</p><p>Das hast du von ihr.</p><p>Ich habe ihr einen Namen gegeben, damit du sie rufen kannst. Eigentlich sind es zwei.</p><p>Also setz dich. Rück ruhig näher, dort hinten zieht es. Gleich fangen zwei alte Frauen an zu erzählen, und die eine von ihnen hört so schnell nicht wieder auf.</p><p>Und wenn das Feuer kleiner wird, leg Holz nach.</p></div></section>
 </div>
 <div class="braid" aria-hidden="true"></div>
 <section id="band2"><img src="leserin.jpg" width="2560" height="1440" alt="Eine junge Frau mit Brille sitzt abends auf einem Baumstamm an einem Fluss, eine kleine Felldecke über den Knien, und liest am Lagerfeuer Der rote Mond">
-<div class="teaser"><p class="vol">Band 2, erscheint am 1. März 2027</p><h2>Der hungrige Himmel</h2><p>Zwölfhundert Winter später weiß keiner mehr, wozu die rote Scheibe da ist. Geblieben ist nur ein Satz: Einmal herum, dann erschrickst du.</p><p class="src">Die Saga deiner Ahnen ist auf drei Bände angelegt.</p></div></section>
+<div class="teaser"><h2>Der hungrige Himmel</h2><p class="vol">Band 2, erscheint am 1. März 2027</p><p>Zwölfhundert Winter später weiß keiner mehr, wozu die rote Scheibe da ist. Geblieben ist nur ein Satz: Einmal herum, dann erschrickst du.</p><p class="src">Die Saga deiner Ahnen ist auf drei Bände angelegt.</p></div></section>
 <section id="autor" class="black"><img src="feuer.jpg" alt="Zwei alte Frauen in Fellen sitzen nachts an einem kleinen Feuer am Fluss, über der Schlucht steht ein roter Mond">
 <div><h2>Über den Schriftsteller</h2>
 <p>Schon als Kind wollte Samuel Wolf wissen, was vor unserer Zeitrechnung geschehen ist. Ihn faszinierten die Geschichten der Steinzeit und die Geheimnisse, die sie bis heute für uns bergen.</p>
