@@ -89,10 +89,12 @@ nav a:hover{text-decoration:underline}
 .book div{position:relative;z-index:1;width:min(27em,40vw)}
 .vol{color:var(--dim);margin-bottom:14px}
 .book h2+p{margin:26px 0 34px}
-.braid{position:relative;z-index:3;isolation:isolate;height:96px;margin-block:-48px;background:url(seil.webp) center/auto 96px repeat-x;pointer-events:none}
+/* Seil mit Knoten wie die Knotenschnur in Band 2; --v schiebt die Knoten, damit beide Seile verschieden sind */
+.braid{--v:136px;position:relative;z-index:3;isolation:isolate;height:142px;margin-block:-71px;background:url(seil-knoten.webp) calc(50% + var(--v)) 50%/auto 142px repeat-x;pointer-events:none}main .braid{--v:-789px}
+@media(max-width:1060px){.braid{--v:506px}main .braid{--v:-429px}}
 /* Warmes Feuerlicht auf dem Seil, zarter Schein darueber */
-.braid::before{content:"";position:absolute;z-index:-1;inset:-50px 0 -30px;background:radial-gradient(62% 50% at 50% 50%,#ff9a4a1c,transparent)}
-.braid::after{content:"";position:absolute;inset:0;background:linear-gradient(#ffb566,#ff8a3c 55%,#c4551f);mix-blend-mode:soft-light;opacity:.22;-webkit-mask:url(seil.webp) center/auto 96px repeat-x;mask:url(seil.webp) center/auto 96px repeat-x}
+.braid::before{content:"";position:absolute;z-index:-1;inset:-27px 0 -7px;background:radial-gradient(62% 50% at 50% 50%,#ff9a4a1c,transparent)}
+.braid::after{content:"";position:absolute;inset:0;background:linear-gradient(#ffb566,#ff8a3c 55%,#c4551f);mix-blend-mode:soft-light;opacity:.22;-webkit-mask:url(seil-knoten.webp) calc(50% + var(--v)) 50%/auto 142px repeat-x;mask:url(seil-knoten.webp) calc(50% + var(--v)) 50%/auto 142px repeat-x}
 .petrol{background:url(geflecht-petrol.svg)}.black{background:url(geflecht-schwarz.svg)}
 .book div::before{content:"";position:absolute;z-index:-1;inset:-60px -70px;background:radial-gradient(closest-side,var(--f) 62%,transparent)}
 .petrol{--f:#0b353b}.black{--f:#07090a}
